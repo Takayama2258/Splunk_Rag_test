@@ -1,0 +1,11 @@
+_time,host,source,text
+2024-01-15 10:23:45,web01,linux_secure,"SSH authentication failed from 192.168.1.100 user=admin"
+2024-01-15 10:24:01,web02,linux_secure,"SSH authentication failed from 10.0.0.55 user=root"
+2024-01-15 10:25:10,db01,linux_secure,"SSH login successful from 172.16.0.1 user=deploy"
+2024-01-15 11:00:00,web01,apache_access,"HTTP 500 Internal Server Error on /api/v1/users"
+2024-01-15 11:05:22,web03,palo_alto,"Firewall blocked 192.168.1.100 after 10 failed SSH attempts"
+2024-01-15 12:00:00,db01,collectd,"CPU usage 95% - slow query detected on table orders"
+2024-01-15 12:30:00,web01,linux_secure,"SSH authentication failed from 192.168.1.100 user=admin attempt=5"
+2024-01-15 13:00:00,proxy1,proxy_log,"URL blocked: 10.0.0.55 -> https://malware.example.com"
+2024-01-15 14:00:00,web02,apache_access,"HTTP 200 GET /health - Health check OK"
+2024-01-15 14:30:00,db02,backup_log,"Backup completed successfully. Size: 2.3GB"
